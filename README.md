@@ -1,1 +1,1 @@
-this is a temp directory, when I do PoC this folder will be deleted
+this is a temp file, when I do PoC this file will be deleted and a systematic folder structure will be made
